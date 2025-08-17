@@ -7,9 +7,3 @@ function updateClock() {
 }
 updateClock();               // show right away
 setInterval(updateClock, 1000); // then update every 1s
-
-// 2) React to button clicks (event-driven)
-const btn = document.getElementById('btn');
-btn.addEventListener('click', () => {
-  alert('JavaScript ran this alert automatically!');
-});
